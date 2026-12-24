@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24",
+  "note": "Upload this file to https://github.com/thutakyawvibe/myworker-privacy (root: official_news.json) so MyWorker Thailand fetches live Myanmar-specific & Thailand labour updates automatically at $0 cost.",
+  "items": [
+    {
+      "id": "myanmar-worker-mou-ci-2026-12",
+      "date": "2026-12-24",
+      "category": "myanmar_specific",
+      "sourceName": "DOE / Myanmar Worker Notice",
+      "sourceUrl": "https://eworkpermit.doe.go.th/",
+      "titleMy": "မြန်မာအလုပ်သမားသီးသန့် — MOU နှင့် စာအုပ်သက်တမ်းတိုး လုပ်ငန်းစဉ် စစ်ဆေးရန်",
+      "summaryMy": "ထိုင်းနိုင်ငံရောက် မြန်မာအလုပ်သမားများအတွက် MOU၊ CI နှင့် Work Permit သက်တမ်းတိုး သတ်မှတ်ရက်များသည် အစိုးရအစီအစဉ်အလိုက် ကွာခြားနိုင်ပါသည်။ ပွဲစားစကားကိုသာမယုံဘဲ DOE e-WorkPermit တွင် ကိုယ်တိုင်တိုက်ရိုက်စစ်ဆေးပါ။",
+      "titleEn": "Myanmar Workers — Verify MOU, CI & Work Permit Renewal Steps",
+      "summaryEn": "Renewal rules for Myanmar workers under MOU, CI, and special cabinet schemes differ by worker group. Verify official procedures directly via DOE e-WorkPermit before paying fees.",
+      "titleTh": "แรงงานเมียนมา — ตรวจสอบขั้นตอนต่ออายุ MOU / CI และใบอนุญาตทำงาน",
+      "summaryTh": "เงื่อนไขการต่ออายุของแรงงานเมียนมากลุ่ม MOU / CI และมติ ครม. แตกต่างกัน กรุณาตรวจสอบผ่านระบบ e-WorkPermit โดยตรง"
+    },
+    {
+      "id": "myanmar-passport-consular-2026-12",
+      "date": "2026-12-20",
+      "category": "myanmar_specific",
+      "sourceName": "MFA Consular & Immigration",
+      "sourceUrl": "https://consular.mfa.go.th/th/publicservice/doc4passport/",
+      "titleMy": "မြန်မာအလုပ်သမားများ Passport နှင့် Visa/Stay သက်တမ်း ခွဲခြားစစ်ဆေးရန် သတိပေးချက်",
+      "summaryMy": "Passport သက်တမ်း၊ Visa သက်တမ်း နှင့် နေထိုင်ခွင့်ရက် (Permission to Stay) တို့သည် တစ်ခုတည်းမဟုတ်ပါ။ Passport မူရင်းကို အတည်မပြုနိုင်သော ပွဲစားထံ မအပ်နှံပါနှင့်။",
+      "titleEn": "Myanmar Workers — Separate Passport, Visa & Permission-to-Stay Dates",
+      "summaryEn": "Passport validity, visa expiry, and permission-to-stay are separate dates. Never hand over your original passport to unverified brokers.",
+      "titleTh": "แรงงานเมียนมา — ตรวจสอบวันหมดอายุหนังสือเดินทาง วีซ่า และสิทธิพำนักแยกกัน",
+      "summaryTh": "วันหมดอายุหนังสือเดินทาง วีซ่า และวันครบกำหนดอนุญาตให้อยู่เป็นคนละวันที่ ห้ามมอบหนังสือเดินทางตัวจริงให้ผู้ที่ไม่สามารถตรวจสอบได้"
+    },
+    {
+      "id": "mol-scam-alert-2026-12",
+      "date": "2026-12-24",
+      "category": "scam_alert",
+      "sourceName": "Department of Employment (DOE)",
+      "sourceUrl": "https://eworkpermit.doe.go.th/",
+      "titleMy": "သတိပေးချက် — Work Permit နှင့် စာရွက်စာတမ်းအတု လိမ်လည်မှုများကို သတိထားပါ",
+      "summaryMy": "TikTok / Facebook ပေါ်တွင် တရားဝင်ကြေညာချက်မရှိဘဲ ငွေကြိုလွှဲခိုင်းခြင်း၊ Passport မူရင်းသိမ်းယူခြင်းများသည် လိမ်လည်မှုဖြစ်နိုင်ပါသည်။ ငွေမပေးမီ DOE e-WorkPermit တရားဝင်စနစ်တွင် အမြဲစစ်ဆေးပါ။",
+      "titleEn": "Scam Alert — Verify Work Permit Rules Before Paying Agents",
+      "summaryEn": "Be cautious of unverified TikTok/Facebook posts demanding upfront fees or original passports. Always verify active measures directly on the official DOE e-WorkPermit portal.",
+      "titleTh": "แจ้งเตือนภัย — ตรวจสอบข้อมูลใบอนุญาตทำงานก่อนโอนเงิน",
+      "summaryTh": "โปรดระวังข่าวปลอมหรือผู้แอบอ้างเรียกเก็บเงินล่วงหน้า ตรวจสอบข้อมูลและขั้นตอนอย่างเป็นทางการผ่านระบบ e-WorkPermit ของกรมการจัดหางานทุกครั้ง"
+    },
+    {
+      "id": "mol-min-wage-2026",
+      "date": "2026-11-15",
+      "category": "wage",
+      "sourceName": "Ministry of Labour (MOL)",
+      "sourceUrl": "https://www.mol.go.th/laws",
+      "titleMy": "ထိုင်းပြည်နယ်အလိုက် အနိမ့်ဆုံးလုပ်ခလစာ နှင့် OT အခွင့်အရေး စစ်ဆေးရန်",
+      "summaryMy": "အလုပ်သမားများသည် မိမိအလုပ်လုပ်ရာ ပြည်နယ်အလိုက် သတ်မှတ်ထားသော တရားဝင် အနိမ့်ဆုံးလုပ်ခလစာနှင့် OT နှုန်းထားများကို ရပိုင်ခွင့်ရှိပါသည်။ လစာမရပါက အလုပ်သမားကာကွယ်ရေးရုံး e-Service မှတစ်ဆင့် တိုင်ကြားနိုင်သည်။",
+      "titleEn": "Check Official Provincial Minimum Wage & OT Entitlements",
+      "summaryEn": "Workers are entitled to the statutory minimum wage for their province plus legal OT multipliers. Unpaid wages can be reported via the official Labour Protection e-Service.",
+      "titleTh": "ตรวจสอบอัตราค่าจ้างขั้นต่ำและสิทธิค่าล่วงเวลา (OT) ตามจังหวัด",
+      "summaryTh": "ลูกจ้างมีสิทธิได้รับค่าจ้างขั้นต่ำตามประกาศของจังหวัดและค่าล่วงเวลาตามกฎหมาย หากไม่ได้รับค่าจ้างสามารถยื่นคำร้องผ่านระบบ e-Service ของกรมสวัสดิการฯ"
+    },
+    {
+      "id": "doe-work-permit-portal-2026",
+      "date": "2026-11-01",
+      "category": "work_permit",
+      "sourceName": "Department of Employment (DOE)",
+      "sourceUrl": "https://www.doe.go.th/prd/main",
+      "titleMy": "နိုင်ငံခြားသားအလုပ်သမား Work Permit နှင့် သက်တမ်းတိုး ကြေညာချက်များ",
+      "summaryMy": "MOU၊ ပန်းရောင်ကတ် နှင့် အစိုးရအထူးအစီအစဉ်အလိုက် သက်တမ်းတိုးရက်များ မတူညီနိုင်ပါ။ နောက်ဆုံးတရားဝင်ကြေညာချက်ကို DOE တရားဝင်ဝက်ဘ်ဆိုက်တွင် တိုက်ရိုက်စစ်ဆေးပါ။",
+      "titleEn": "Foreign Worker Work Permit & Renewal Announcements",
+      "summaryEn": "Renewal deadlines differ across MOU, Pink Card, and special cabinet schemes. Always verify official dates directly on the Department of Employment website.",
+      "titleTh": "ประกาศการต่ออายุใบอนุญาตทำงานแรงงานต่างด้าว",
+      "summaryTh": "กำหนดการต่ออายุใบอนุญาตทำงานแตกต่างกันตามกลุ่มแรงงาน (MOU / บัตรชมพู / มติ ครม.) กรุณาตรวจสอบประกาศล่าสุดจากกรมการจัดหางานโดยตรง"
+    },
+    {
+      "id": "imm-tm47-90day-2026",
+      "date": "2026-10-20",
+      "category": "immigration",
+      "sourceName": "Thai Immigration Bureau",
+      "sourceUrl": "https://tm47.immigration.go.th/tm47/#/login",
+      "titleMy": "90-Day Report (TM.47) အွန်လိုင်းတင်ခြင်း နှင့် သတ်မှတ်ရက် သတိပေးချက်",
+      "summaryMy": "90-Day Report ကို သတ်မှတ်ရက်မတိုင်မီ ၁၅ ရက်အတွင်း အွန်လိုင်း (TM.47) သို့မဟုတ် လဝကရုံးတွင် တင်နိုင်ပါသည်။ ရက်ကျော်ပါက ဒဏ်ကြေးရှိနိုင်သဖြင့် ကြိုတင်စစ်ဆေးပါ။",
+      "titleEn": "90-Day Report (TM.47) Online Filing & Deadline Reminder",
+      "summaryEn": "Submit your 90-Day address report up to 15 days before the due date via the official Immigration TM.47 portal or local office to avoid late fines.",
+      "titleTh": "การรายงานตัว 90 วัน (TM.47) ออนไลน์ และข้อควรระวังเรื่องกำหนดเวลา",
+      "summaryTh": "สามารถแจ้งที่พักอาศัยทุก 90 วันล่วงหน้าได้ 15 วันผ่านระบบ TM.47 ออนไลน์ หรือที่สำนักงานตรวจคนเข้าเมืองเพื่อหลีกเลี่ยงค่าปรับ"
+    }
+  ]
+}
