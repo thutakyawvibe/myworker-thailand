@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>MyWorker Thailand — Official App for Myanmar Workers in Thailand</title>
   <meta name="description" content="100% Free & Private app for Myanmar migrant workers in Thailand: 90-Day exact reminders, Salary & OT calculator, verified Thai Ministry of Labour news, offline Thai phrases, AI Q&A & Emergency SOS." />
+  <link rel="canonical" href="https://myworkerthailand.com/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MyWorker Thailand",
+    "operatingSystem": "Android",
+    "applicationCategory": "LifestyleApplication",
+    "url": "https://myworkerthailand.com/",
+    "image": "https://myworkerthailand.com/assets/og_cover.png",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "THB" },
+    "inLanguage": ["my", "en", "th"],
+    "description": "100% Free & Private companion app for Myanmar workers in Thailand: 90-Day exact reminders, Salary & OT calculator, verified MOL/DOE news, offline Thai phrases, 3-Tier AI Q&A & Emergency SOS."
+  }
+  </script>
   <link rel="icon" type="image/png" href="assets/app_icon.png" />
   <link rel="apple-touch-icon" href="assets/app_icon.png" />
   <meta property="og:type" content="website" />
@@ -455,10 +470,22 @@
     }
     .lb-btn:hover { background: rgba(52,211,153,0.28); transform: translateY(-2px); }
 
+    .mob-quick-nav { display: none; }
     @media (max-width: 900px) {
       .hero-grid, .bento, .news-grid, .sources-grid, .mod-list, .contact-grid, .calc-grid, .calc-inputs, .shots-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
-      .hero { padding: 40px 0 32px; }
+      .mob-quick-nav {
+        display: flex; gap: 8px; overflow-x: auto; padding: 8px 16px 10px;
+        border-top: 1px solid rgba(255,255,255,0.08);
+        scrollbar-width: none; -webkit-overflow-scrolling: touch;
+      }
+      .mob-quick-nav::-webkit-scrollbar { display: none; }
+      .mob-quick-nav a {
+        flex: 0 0 auto; padding: 6px 12px; border-radius: 999px;
+        background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
+        color: #E2EEF9; font-size: 0.78rem; font-weight: 600; white-space: nowrap;
+      }
+      .hero { padding: 34px 0 32px; }
     }
   </style>
 </head>
@@ -484,6 +511,14 @@
         <button class="lang-btn" id="l-th" onclick="setLang('th')">ไทย</button>
       </div>
     </div>
+    <div class="mob-quick-nav">
+      <a href="#screenshots" data-i18n="nav_shots">App ပုံများ</a>
+      <a href="#calculator" data-i18n="nav_calc">OT တွက်စက်</a>
+      <a href="#news" data-i18n="nav_news">သတင်း</a>
+      <a href="#faq" data-i18n="nav_faq">အမေးအဖြေ</a>
+      <a href="#contact" data-i18n="nav_contact">ဆက်သွယ်ရန်</a>
+      <a id="mob-privacy" href="privacy.html?lang=my" data-i18n="nav_privacy">မူဝါဒ</a>
+    </div>
   </header>
 
   <main class="container">
@@ -495,7 +530,7 @@
           <h1 data-i18n="hero_title">ထိုင်းရောက် မြန်မာအလုပ်သမားများအတွက် <span>ယုံကြည်စိတ်ချရဆုံး</span> လက်ထောက် App</h1>
           <p class="lead" data-i18n="hero_lead">90-Day Report အချိန်အတိအကျ သတိပေးချက်၊ လစာ/OT တွက်စက်၊ ထိုင်းအလုပ်သမားဝန်ကြီးဌာန (MOL/DOE) သတင်းအမှန်များ၊ Offline ထိုင်းစကားစုများနှင့် အရေးပေါ် SOS အကူအညီ — မြန်မာ၊ ထိုင်း၊ အင်္ဂလိပ် ၃ ဘာသာဖြင့် တစ်နေရာတည်းမှာ။</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.myworkerthailand.app" target="_blank" rel="noopener">
+            <a id="play-cta" class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.myworkerthailand.app" target="_blank" rel="noopener" onclick="return handlePlayClick(event)">
               ▶ <span data-i18n="cta_play">Google Play တွင် အခမဲ့ရယူရန်</span>
             </a>
             <a class="btn btn-glass" href="#news" data-i18n="cta_news">တရားဝင်သတင်းများ ဖတ်ရန်</a>
@@ -749,6 +784,20 @@
     </section>
   </main>
 
+  <!-- PLAY STORE LAUNCH STATUS MODAL -->
+  <div id="play-backdrop" class="lb-backdrop" onclick="if(event.target===this) closePlayModal()">
+    <div class="lb-box" style="max-width:480px;padding:24px;text-align:center">
+      <div style="font-size:2.4rem">🚀</div>
+      <h3 style="font-size:1.2rem;color:#fff" data-i18n="pm_title">Google Play Store တွင် မကြာမီ ရရှိပါမည်!</h3>
+      <p style="font-size:0.9rem;color:var(--muted);line-height:1.7" data-i18n="pm_desc">MyWorker Thailand App သည် လက်ရှိ Google Play Store ၏ တရားဝင်လုံခြုံရေးစစ်ဆေးမှု (Review) အဆင့်တွင် ရှိနေပါသည်။ Official Facebook Page ကို Follow ထားပါက ထွက်ရှိတာနဲ့ ချက်ချင်းသိရပါမည်။</p>
+      <div style="display:flex;flex-direction:column;gap:10px;width:100%;margin-top:6px">
+        <a class="btn btn-primary" style="justify-content:center" href="https://www.facebook.com/profile.php?id=61598238950017" target="_blank" rel="noopener">📘 <span data-i18n="pm_fb">Official Facebook Page ကို Follow လုပ်ထားရန်</span></a>
+        <a class="btn btn-glass" style="justify-content:center" href="#calculator" onclick="closePlayModal()">💰 <span data-i18n="pm_calc">Website ပေါ်မှာ OT တွက်စက် ချက်ချင်းသုံးရန်</span></a>
+        <button type="button" class="lb-btn" onclick="closePlayModal()" data-i18n="pm_close">ပိတ်ရန်</button>
+      </div>
+    </div>
+  </div>
+
   <!-- SCREENSHOT LIGHTBOX MODAL -->
   <div id="lb-backdrop" class="lb-backdrop" onclick="if(event.target===this) closeLightbox()">
     <div class="lb-box">
@@ -818,6 +867,11 @@
         hero_title: 'ထိုင်းရောက် မြန်မာအလုပ်သမားများအတွက် <span>ယုံကြည်စိတ်ချရဆုံး</span> လက်ထောက် App',
         hero_lead: '90-Day Report အချိန်အတိအကျ သတိပေးချက်၊ လစာ/OT တွက်စက်၊ ထိုင်းအလုပ်သမားဝန်ကြီးဌာန (MOL/DOE) သတင်းအမှန်များ၊ Offline ထိုင်းစကားစုများနှင့် အရေးပေါ် SOS အကူအညီ — မြန်မာ၊ ထိုင်း၊ အင်္ဂလိပ် ၃ ဘာသာဖြင့် တစ်နေရာတည်းမှာ။',
         cta_play: 'Google Play တွင် အခမဲ့ရယူရန်', cta_news: 'တရားဝင်သတင်းများ ဖတ်ရန်',
+        pm_title: 'Google Play Store တွင် မကြာမီ ရရှိပါမည်!',
+        pm_desc: 'MyWorker Thailand App သည် လက်ရှိ Google Play Store ၏ တရားဝင်လုံခြုံရေးစစ်ဆေးမှု (Review) အဆင့်တွင် ရှိနေပါသည်။ Official Facebook Page ကို Follow ထားပါက ထွက်ရှိတာနဲ့ ချက်ချင်းသိရပါမည်။',
+        pm_fb: 'Official Facebook Page ကို Follow လုပ်ထားရန်',
+        pm_calc: 'Website ပေါ်မှာ OT တွက်စက် ချက်ချင်းသုံးရန်',
+        pm_close: 'ပိတ်ရန်',
         stat_1: 'အခကြေးငွေ လုံးဝမကောက်ခံပါ', stat_2: 'မြန်မာ • ไทย • English', stat_3: 'အင်တာနက်မရှိလည်း အရေးပေါ်သုံးနိုင်',
         mock_hello: 'မင်္ဂလာပါ', mock_sub: 'ထိုင်းရောက် မြန်မာအလုပ်သမားလမ်းညွှန်', mock_lock: '🔒 100% Private — ဖုန်းထဲမှာပဲ သိမ်းထားသည်',
         mock_sos: '🚨 အခုချက်ချင်း အကူအညီလိုသည် (SOS)', mock_news: '📰 တရားဝင် MOL/DOE သတင်းများ • Anti-Scam Verified',
@@ -867,6 +921,11 @@
         hero_title: 'The Most <span>Trusted</span> Companion App for Myanmar Workers in Thailand',
         hero_lead: 'Exact-time 90-Day Report reminders, Salary & OT calculator, verified Thai Ministry of Labour (MOL/DOE) updates, offline Thai phrase cards, 3-Tier AI Q&A, and Emergency SOS — in Burmese, Thai & English.',
         cta_play: 'Get Free on Google Play', cta_news: 'Read Verified News',
+        pm_title: 'Launching on Google Play Very Soon!',
+        pm_desc: 'MyWorker Thailand is currently in final Google Play Store security review. Follow our Official Facebook Page to get notified the moment public download opens!',
+        pm_fb: 'Follow Official Facebook Page',
+        pm_calc: 'Use Free Web OT Calculator Now',
+        pm_close: 'Close',
         stat_1: 'Zero Fees, Zero Scams', stat_2: 'Burmese • Thai • English', stat_3: 'Works Offline When Needed',
         mock_hello: 'Welcome', mock_sub: 'Myanmar Worker Guide in Thailand', mock_lock: '🔒 100% Private — Stored Locally Only',
         mock_sos: '🚨 HELP ME NOW (Emergency SOS)', mock_news: '📰 Verified MOL/DOE News • Anti-Scam',
@@ -916,6 +975,11 @@
         hero_title: 'แอปผู้ช่วยที่<span>น่าเชื่อถือ</span>สำหรับแรงงานเมียนมาในประเทศไทย',
         hero_lead: 'แจ้งเตือนรายงานตัว 90 วันตรงเวลา เครื่องคำนวณค่าจ้าง/OT ข่าวสารทางการจากกระทรวงแรงงาน ประโยคภาษาไทยออฟไลน์ ผู้ช่วย AI และปุ่มช่วยเหลือฉุกเฉิน SOS รองรับ 3 ภาษา',
         cta_play: 'ดาวน์โหลดฟรีบน Google Play', cta_news: 'อ่านข่าวทางการ',
+        pm_title: 'พร้อมให้ดาวน์โหลดบน Google Play เร็ว ๆ นี้!',
+        pm_desc: 'แอป MyWorker Thailand กำลังอยู่ในขั้นตอนการตรวจสอบความปลอดภัยขั้นสุดท้ายของ Google Play กดติดตามเพจ Facebook ทางการเพื่อรับแจ้งเตือนทันทีที่เปิดให้ดาวน์โหลด',
+        pm_fb: 'ติดตามเพจ Facebook ทางการ',
+        pm_calc: 'ใช้เครื่องคำนวณ OT ฟรีบนเว็บเลย',
+        pm_close: 'ปิด',
         stat_1: 'ฟรี ไม่มีค่าใช้จ่ายแอบแฝง', stat_2: 'เมียนมา • ไทย • อังกฤษ', stat_3: 'ใช้งานฉุกเฉินแบบออฟไลน์ได้',
         mock_hello: 'ยินดีต้อนรับ', mock_sub: 'คู่มือแรงงานเมียนมาในประเทศไทย', mock_lock: '🔒 ส่วนตัว 100% — เก็บไว้ในเครื่องเท่านั้น',
         mock_sos: '🚨 ขอความช่วยเหลือด่วน (SOS)', mock_news: '📰 ข่าวกระทรวงแรงงานทางการ • ป้องกันข่าวปลอม',
@@ -937,6 +1001,15 @@
         read_src: 'เปิดเว็บไซต์ทางการ ↗'
       }
     };
+
+    const PLAY_STORE_LIVE = false; // Flip to true once Google Play public release is live
+    function handlePlayClick(e) {
+      if (PLAY_STORE_LIVE) return true;
+      e.preventDefault();
+      document.getElementById('play-backdrop').classList.add('open');
+      return false;
+    }
+    function closePlayModal() { document.getElementById('play-backdrop').classList.remove('open'); }
 
     let currentLang = 'my';
     let currentCat = 'all';
@@ -1167,7 +1240,7 @@
         const k = el.getAttribute('data-i18n');
         if (I18N[l][k]) el.innerHTML = I18N[l][k];
       });
-      ['nav-privacy','verify-privacy','foot-privacy'].forEach(id => {
+      ['nav-privacy','mob-privacy','verify-privacy','foot-privacy'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.href = 'privacy.html?lang=' + l;
       });
