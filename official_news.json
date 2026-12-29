@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-30",
   "note": "Upload this file to https://github.com/thutakyawvibe/myworker-privacy (root: official_news.json) so MyWorker Thailand fetches live Myanmar-specific & Thailand labour updates automatically at $0 cost.",
   "items": [
+    {
+      "id": "thailand-cabinet-renewal-2027-to-2029-2026-12-30",
+      "date": "2026-12-30",
+      "category": "myanmar_specific",
+      "sourceName": "Thai Cabinet & MOL / DOE",
+      "sourceUrl": "https://eworkpermit.doe.go.th/",
+      "titleMy": "🚨 အရေးကြီးသတင်း — 13.02.2027 နှင့် 31.03.2027 အုပ်စု (၂) ခု Work Permit သက်တမ်း 13.02.2029 ထိ တိုးမြှင့်ခွင့်ပြု!",
+      "summaryMy": "ထိုင်းဝန်ကြီးများအဖွဲ့ (ครม.) နှင့် အလုပ်သမားဝန်ကြီးဌာနတို့မှ မြန်မာ၊ လာအို၊ ဗီယက်နမ် အလုပ်သမား ၂.၃၇ သန်းကျော် (13.02.2027 နှင့် 31.03.2027 ကုန်ဆုံးမည့်အုပ်စု ၂ ခု) အား 13.02.2029 ထိ ဆက်လက်နေထိုင်အလုပ်လုပ်ခွင့် မူအားဖြင့် သဘောတူလိုက်ပါသည်။ ⚠️ အော်တိုသက်တမ်းတိုးမဟုတ်ပါ — သက်တမ်းမကုန်မီ eworkpermit.doe.go.th မှတစ်ဆင့် တရားဝင်လျှောက်ထားရမည် (အစိုးရကြေး 1,900 ဘတ်: လျှောက်လွှာ 100 + ပါမစ် 1,800)။ ပတ်စ်ပို့/CI သက်တမ်းကုန်သူများ 30.06.2027 အတွင်း အသစ်ပြုလုပ်ပြီး ဗီဇာထည့်ရမည်။ တရားဝင် ဝန်ကြီးဌာန ကြေညာချက်ထွက်ရှိမှ စတင်လျှောက်ထားနိုင်မည်ဖြစ်ပြီး 1506 (နှိပ် 2) တွင် စစ်ဆေးနိုင်ပါသည်။",
+      "titleEn": "BREAKING — Work Permit Renewal Approved Until 13 Feb 2029 for 13.02.2027 & 31.03.2027 Groups",
+      "summaryEn": "Thailand's Cabinet & Ministry of Labour approved extending stay and work permits until 13 Feb 2029 for 2.37M+ Myanmar, Lao, and Vietnamese workers expiring on 13 Feb 2027 and 31 Mar 2027. Not automatic — employers must file via eworkpermit.doe.go.th before expiry once official ministerial notices take effect (official permit fee: 1,900 THB; medical check & insurance/SSO required; passport/CI & visa completion deadline: 30 Jun 2027).",
+      "titleTh": "ข่าวด่วน — ครม. เห็นชอบต่ออายุใบอนุญาตทำงานกลุ่ม 13 ก.พ. 2570 และ 31 มี.ค. 2570 ถึง 13 ก.พ. 2572",
+      "summaryTh": "ครม. เห็นชอบผ่อนผันแรงงาน 3 สัญชาติ (เมียนมา ลาว เวียดนาม) กว่า 2.37 ล้านคน กลุ่มหมดอายุ 13 ก.พ. 2570 และ 31 มี.ค. 2570 ให้อยู่และทำงานได้ถึง 13 ก.พ. 2572 ไม่ต่ออัตโนมัติ ต้องยื่นคำขอผ่าน eworkpermit.doe.go.th ก่อนหมดอายุ ค่าธรรมเนียมรวม 1,900 บาท ตรวจสุขภาพ/ประกันสุขภาพ และทำพาสปอร์ต+วีซ่าให้เสร็จภายใน 30 มิ.ย. 2570 หลังประกาศกระทรวงมีผลบังคับใช้"
+    },
     {
       "id": "myanmar-worker-mou-ci-2026-12",
       "date": "2026-12-24",

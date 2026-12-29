@@ -1,0 +1,30 @@
+name: Auto-Update Official Thai MOL/DOE Migrant Worker News
+
+on:
+  schedule:
+    - cron: '0 1,11 * * *' # 08:00 ICT and 18:00 ICT daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch official Thai MOL/DOE/PRD RSS feeds and update official_news.json
+        run: |
+          python3 scripts/auto_fetch_mol_news.py
+      - name: Commit and push if updated
+        run: |
+          git config user.name "MyWorker News Bot"
+          git config user.email "myworkerthailand@gmail.com"
+          if ! git diff --quiet official_news.json; then
+            git add official_news.json
+            git commit -m "Auto-update official Thai MOL/DOE worker news ($(date -u +%Y-%m-%d))"
+            git push
+          fi
