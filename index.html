@@ -20,8 +20,8 @@
     "description": "100% Free & Private companion app for Myanmar workers in Thailand: 90-Day exact reminders, Salary & OT calculator, verified MOL/DOE news, offline Thai phrases, 3-Tier AI Q&A & Emergency SOS."
   }
   </script>
-  <link rel="icon" type="image/png" href="assets/app_icon.png" />
-  <link rel="apple-touch-icon" href="assets/app_icon.png" />
+  <link rel="icon" type="image/png" href="assets/app_icon.png?v=2" />
+  <link rel="apple-touch-icon" href="assets/app_icon.png?v=2" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://myworkerthailand.com/" />
   <meta property="og:title" content="MyWorker Thailand — Official Free App for Myanmar Workers in Thailand" />
@@ -429,6 +429,7 @@
     .shot-frame img {
       width: 100%; aspect-ratio: 9 / 19.2; object-fit: cover; object-position: top;
       border-radius: 18px; display: block;
+      -webkit-user-drag: none; user-select: none; pointer-events: none;
     }
     .shot-zoom-pill {
       position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%) translateY(6px);
@@ -580,12 +581,15 @@
         <p data-i18n="scam_desc">MyWorker Thailand သည် မည်သည့်အခကြေးငွေမှ မကောက်ခံပါ။ Passport မူရင်းနှင့် Password များကို ဘယ်တော့မှ မတောင်းပါ။</p>
       </div>
       <div class="verified-links">
-        <a class="v-pill" href="https://www.facebook.com/profile.php?id=61598238950017" target="_blank" rel="noopener">📘 Official Facebook</a>
-        <a class="v-pill" href="https://www.tiktok.com/@myworker.thiland" target="_blank" rel="noopener">🎵 Official TikTok</a>
+        <a class="v-pill" href="https://www.facebook.com/myworkerthailand" target="_blank" rel="noopener">📘 Official Facebook</a>
+        <a class="v-pill" href="https://www.tiktok.com/@myworker.thailand" target="_blank" rel="noopener">🎵 Official TikTok</a>
+        <a class="v-pill" href="https://www.instagram.com/myworker.thailand/" target="_blank" rel="noopener">📸 Official Instagram</a>
         <a class="v-pill" href="https://t.me/MyWorkerThailand" target="_blank" rel="noopener">✈️ Official Telegram</a>
         <a class="v-pill" href="https://t.me/MyWorkerThailandBot" target="_blank" rel="noopener">🤖 24/7 Auto-Reply Bot</a>
-        <a class="v-pill" href="https://ttkdhamma.com/card" target="_blank" rel="noopener">🎴 All Official Links</a>
+        <a class="v-pill" href="https://line.me/ti/p/E8u2r7QKxD" target="_blank" rel="noopener">💚 Official LINE (For LINE Users)</a>
+        <a class="v-pill" href="https://ttkdhamma.com/card" target="_blank" rel="noopener">🎴 All Official Links (14)</a>
         <a class="v-pill" id="verify-privacy" href="privacy.html?lang=my">🔒 Privacy Policy</a>
+        <a class="v-pill" href="terms.html">📜 Terms &amp; Copyright</a>
       </div>
     </div>
 
@@ -630,7 +634,7 @@
     </section>
 
     <!-- 3D REAL APP SCREENSHOTS SHOWCASE -->
-    <section id="screenshots">
+    <section id="screenshots" oncontextmenu="return false">
       <div class="sec-head">
         <h2 data-i18n="shots_heading">📱 App အတွင်းပိုင်း တကယ့် Screen ပုံများ (Real App Preview)</h2>
         <p data-i18n="shots_sub">MyWorker Thailand V5.1 ကို Android ဖုန်းထဲမှာ တကယ်ဖွင့်သုံးထားတဲ့ မျက်နှာပြင်အစစ်များ — ပုံတစ်ပုံချင်းစီကို နှိပ်ပြီး အကြီးချဲ့ကြည့်နိုင်ပါသည်။</p>
@@ -747,10 +751,10 @@
             <h3 style="font-size:1.15rem;margin-bottom:10px" data-i18n="ct_fast_t">💬 အမြန်ဆုံး ဆက်သွယ်နိုင်မည့် Channel များ</h3>
             <p style="color:var(--muted);font-size:0.9rem;margin-bottom:18px" data-i18n="ct_fast_d">Email မသုံးတတ်သော အလုပ်သမားများအနေဖြင့် Official Facebook Page မှတစ်ဆင့် တိုက်ရိုက် Message ပို့နိုင်ပါသည်။</p>
             <div style="display:flex;flex-direction:column;gap:12px">
-              <a class="btn btn-primary" style="justify-content:center" href="https://www.facebook.com/profile.php?id=61598238950017" target="_blank" rel="noopener">📘 <span data-i18n="ct_fb">Official Facebook Page မှ စာပို့ရန်</span></a>
+              <a class="btn btn-primary" style="justify-content:center" href="https://www.facebook.com/myworkerthailand" target="_blank" rel="noopener">📘 <span data-i18n="ct_fb">Official Facebook Page မှ စာပို့ရန်</span></a>
               <a class="btn btn-glass" style="justify-content:center" href="https://t.me/MyWorkerThailand" target="_blank" rel="noopener">✈️ Telegram Channel (@MyWorkerThailand)</a>
               <a class="btn btn-glass" style="justify-content:center" href="https://t.me/MyWorkerThailandBot" target="_blank" rel="noopener">🤖 24/7 Auto-Reply Bot (@MyWorkerThailandBot)</a>
-              <a class="btn btn-glass" style="justify-content:center" href="https://www.tiktok.com/@myworker.thiland" target="_blank" rel="noopener">🎵 <span data-i18n="ct_tt">Official TikTok (@myworker.thiland)</span></a>
+              <a class="btn btn-glass" style="justify-content:center" href="https://www.tiktok.com/@myworker.thailand" target="_blank" rel="noopener">🎵 <span data-i18n="ct_tt">Official TikTok (@myworker.thailand)</span></a>
               <a class="btn btn-glass" style="justify-content:center" href="mailto:myworkerthailand@gmail.com">✉️ myworkerthailand@gmail.com</a>
             </div>
           </div>
@@ -796,7 +800,7 @@
       <h3 style="font-size:1.2rem;color:#fff" data-i18n="pm_title">Google Play Store တွင် မကြာမီ ရရှိပါမည်!</h3>
       <p style="font-size:0.9rem;color:var(--muted);line-height:1.7" data-i18n="pm_desc">MyWorker Thailand App သည် လက်ရှိ Google Play Store ၏ တရားဝင်လုံခြုံရေးစစ်ဆေးမှု (Review) အဆင့်တွင် ရှိနေပါသည်။ Official Facebook Page ကို Follow ထားပါက ထွက်ရှိတာနဲ့ ချက်ချင်းသိရပါမည်။</p>
       <div style="display:flex;flex-direction:column;gap:10px;width:100%;margin-top:6px">
-        <a class="btn btn-primary" style="justify-content:center" href="https://www.facebook.com/profile.php?id=61598238950017" target="_blank" rel="noopener">📘 <span data-i18n="pm_fb">Official Facebook Page ကို Follow လုပ်ထားရန်</span></a>
+        <a class="btn btn-primary" style="justify-content:center" href="https://www.facebook.com/myworkerthailand" target="_blank" rel="noopener">📘 <span data-i18n="pm_fb">Official Facebook Page ကို Follow လုပ်ထားရန်</span></a>
         <a class="btn btn-glass" style="justify-content:center" href="#calculator" onclick="closePlayModal()">💰 <span data-i18n="pm_calc">Website ပေါ်မှာ OT တွက်စက် ချက်ချင်းသုံးရန်</span></a>
         <button type="button" class="lb-btn" onclick="closePlayModal()" data-i18n="pm_close">ပိတ်ရန်</button>
       </div>
@@ -831,17 +835,25 @@
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:18px;font-weight:600;color:#fff">
           <a id="foot-privacy" href="privacy.html?lang=my" data-i18n="nav_privacy">Privacy Policy</a>
-          <a href="https://www.facebook.com/profile.php?id=61598238950017" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://www.tiktok.com/@myworker.thiland" target="_blank" rel="noopener">TikTok</a>
+          <a href="terms.html">Terms &amp; Copyright</a>
+          <a href="https://www.facebook.com/myworkerthailand" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.tiktok.com/@myworker.thailand" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.instagram.com/myworker.thailand/" target="_blank" rel="noopener">Instagram</a>
           <a href="https://t.me/MyWorkerThailand" target="_blank" rel="noopener">Telegram</a>
           <a href="https://t.me/MyWorkerThailandBot" target="_blank" rel="noopener">24/7 Bot</a>
+          <a href="https://line.me/ti/p/E8u2r7QKxD" target="_blank" rel="noopener">Official LINE</a>
           <a href="https://ttkdhamma.com/card" target="_blank" rel="noopener">All Official Links</a>
           <a href="https://ttkdhamma.com/" target="_blank" rel="noopener">TTK Dhamma</a>
         </div>
       </div>
-      <div style="margin-top:20px;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);font-size:0.82rem;line-height:1.65" data-i18n="footer_disclaimer">
+      <div style="margin-top:16px;padding:14px 18px;border-radius:14px;background:rgba(239,68,68,0.09);border:1px solid rgba(252,165,165,0.32);font-size:0.82rem;line-height:1.7;color:#f8fafc">
+        <strong style="color:#fde68a">🛡️ အရေးကြီး တရားဝင် အသိပေးကြေညာချက် (Anti-Scam &amp; Cyber Law Notice):</strong>
+        ကျနော် Thuta Kyaw နှင့် MyWorker Thailand အနေဖြင့် မည်သူ့ထံမှ ငွေကြေးချေးငှားခြင်း၊ ငွေကြေးထုတ်ချေးခြင်းနှင့် ဘဏ် OTP တောင်းခံခြင်းများ လုံးဝ မပြုလုပ်ပါ။ Official အကောင့်များမှအပ တရားမဝင်အကောင့်တုများမှ ဖြစ်ပေါ်လာသော ကိစ္စရပ်အားလုံးအတွက် တာဝန်ယူဖြေရှင်းပေးမည် မဟုတ်ဘဲ ဆိုက်ဘာဥပဒေ (Computer Crime Act / Cyber Law) နှင့်အညီ အရေးယူသွားမည် ဖြစ်ပါသည်။
+      </div>
+      <div style="margin-top:14px;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.12);font-size:0.82rem;line-height:1.65" data-i18n="footer_disclaimer">
         <strong>သတိပြုရန် (Disclaimer):</strong> MyWorker Thailand သည် ထိုင်းနိုင်ငံရောက် မြန်မာအလုပ်သမားများအတွက် လွတ်လပ်သော သတင်းအချက်အလက် အက်ပ်ဖြစ်ပြီး ထိုင်းအစိုးရ၊ မြန်မာအစိုးရ သို့မဟုတ် မည်သည့်အစိုးရဌာန/သံရုံးနှင့်မျှ မသက်ဆိုင်ပါ။ တရားဝင်လုပ်ငန်းစဉ်အားလုံးကို သက်ဆိုင်ရာ အစိုးရဝက်ဘ်ဆိုက်များတွင် တိုက်ရိုက်ဆောင်ရွက်ရပါမည်။
       </div>
+      <p style="margin-top:14px;font-size:0.78rem;color:#94a3b8;text-align:center">© 2026–2027 MyWorker Thailand • Thuta Kyaw. All Rights Reserved. Unauthorized reproduction, UI/design cloning, or impersonation is strictly prohibited and subject to Google Play DMCA takedown &amp; legal action.</p>
     </div>
   </footer>
 
@@ -864,7 +876,7 @@
         ct_sub: 'App နဲ့ပတ်သက်ပြီး အကြံပြုချင်တာ၊ Bug တွေ့တာ၊ သတင်းအမှန်စစ်ဆေးပေးစေချင်တာရှိရင် အချိန်မရွေး ဆက်သွယ်နိုင်ပါသည်။',
         ct_fast_t: '💬 အမြန်ဆုံး ဆက်သွယ်နိုင်မည့် Channel များ',
         ct_fast_d: 'Email မသုံးတတ်သော အလုပ်သမားများအနေဖြင့် Official Facebook Page မှတစ်ဆင့် တိုက်ရိုက် Message ပို့နိုင်ပါသည်။',
-        ct_fb: 'Official Facebook Page မှ စာပို့ရန်', ct_tt: 'Official TikTok (@myworker.thiland)',
+        ct_fb: 'Official Facebook Page မှ စာပို့ရန်', ct_tt: 'Official TikTok (@myworker.thailand)',
         ct_warn: '🔒 လုံခြုံရေးသတိပေးချက် — Passport ဓာတ်ပုံ၊ ဘဏ်အချက်အလက်နှင့် Password များကို မည်သည့် Message/Form တွင်မှ မပို့ပါနှင့်။',
         fb_topic_l: 'အကြောင်းအရာ အမျိုးအစား',
         fb_opt1: '💡 အကြံပြုချက် / ဖီချာအသစ်တောင်းဆိုရန်', fb_opt2: '🐛 App Error / Bug တိုင်ကြားရန်',
@@ -918,7 +930,7 @@
         ct_sub: 'Have a suggestion, bug report, scam alert to verify, or NGO partnership inquiry? Reach out anytime.',
         ct_fast_t: '💬 Fastest Official Channels',
         ct_fast_d: 'Prefer messaging instead of email? Reach us directly on our Official Facebook Page.',
-        ct_fb: 'Message Official Facebook Page', ct_tt: 'Official TikTok (@myworker.thiland)',
+        ct_fb: 'Message Official Facebook Page', ct_tt: 'Official TikTok (@myworker.thailand)',
         ct_warn: '🔒 Privacy Notice: Never send passport photos, bank credentials, or passwords in any form or message.',
         fb_topic_l: 'Topic Category',
         fb_opt1: '💡 Suggestion / Feature Request', fb_opt2: '🐛 Report a Bug / Issue',
@@ -972,7 +984,7 @@
         ct_sub: 'มีข้อเสนอแนะ แจ้งปัญหาแอป หรือต้องการให้ตรวจสอบข่าวปลอม สามารถติดต่อเราได้ตลอดเวลา',
         ct_fast_t: '💬 ช่องทางติดต่อทางการที่เร็วที่สุด',
         ct_fast_d: 'สามารถส่งข้อความโดยตรงผ่านเพจ Facebook ทางการได้ทันที',
-        ct_fb: 'ส่งข้อความทางเพจ Facebook ทางการ', ct_tt: 'TikTok ทางการ (@myworker.thiland)',
+        ct_fb: 'ส่งข้อความทางเพจ Facebook ทางการ', ct_tt: 'TikTok ทางการ (@myworker.thailand)',
         ct_warn: '🔒 คำเตือนความปลอดภัย: ห้ามส่งภาพหนังสือเดินทาง ข้อมูลธนาคาร หรือรหัสผ่านในแบบฟอร์มนี้',
         fb_topic_l: 'หัวข้อการติดต่อ',
         fb_opt1: '💡 ข้อเสนอแนะ / ขอฟีเจอร์ใหม่', fb_opt2: '🐛 แจ้งปัญหา / บั๊กในแอป',
