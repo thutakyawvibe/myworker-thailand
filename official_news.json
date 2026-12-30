@@ -4,6 +4,58 @@
   "note": "Upload this file to https://github.com/thutakyawvibe/myworker-privacy (root: official_news.json) so MyWorker Thailand fetches live Myanmar-specific & Thailand labour updates automatically at $0 cost.",
   "items": [
     {
+      "id": "auto-86abdccea732",
+      "date": "2026-12-30",
+      "category": "official_update",
+      "sourceName": "Thailand Labour English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ILVphV2NCZ3pUTGtKcUk4Tm8ycmRuR2NrYnBIcmczcjRzNjRSWlhKTWx4QkdpaTFMa2xCOHM3YnNKM3J2blQyS19kYlNqT0pfdjQ1NG9GODF4cWpEQ2JoUzc5c25TTXc?oc=5",
+      "titleMy": "📰 ထိုင်းအလုပ်သမားသတင်း — Myanmar nationals hold nearly 80% of Thai work permits as Cambodian numbers fall 36% year on year - Nation Thailand",
+      "summaryMy": "ထိုင်းအလုပ်သမားဝန်ကြီးဌာန / တရားဝင်သတင်းရင်းမြစ်မှ အလိုအလျောက်စုစည်းထားသော သတင်းအသစ်ဖြစ်ပါသည်။ အသေးစိတ်ကို မူရင်းလင့်ခ်တွင် ဖတ်ရှုပြီး eworkpermit.doe.go.th တွင် စစ်ဆေးပါ။",
+      "titleEn": "Myanmar nationals hold nearly 80% of Thai work permits as Cambodian numbers fall 36% year on year - Nation Thailand",
+      "summaryEn": "Automatically aggregated official Thailand migrant labour update. Verify details via the source link and eworkpermit.doe.go.th.",
+      "titleTh": "Myanmar nationals hold nearly 80% of Thai work permits as Cambodian numbers fall 36% year on year - Nation Thailand",
+      "summaryTh": "อัปเดตข่าวแรงงานต่างด้าวอัตโนมัติ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นทางและระบบ eworkpermit.doe.go.th"
+    },
+    {
+      "id": "auto-6b9ee6456512",
+      "date": "2026-12-30",
+      "category": "official_update",
+      "sourceName": "Thai MOL / DOE News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mZkZuYWZ4OEl2N0g0bFJZVm1CUllsY2o1N0c4b1BhWk5rdGdySFZYSDZ1SmowRDM1U0tORzIzMGxoWHBNVUF2R0p2d19fTi1jd1E?oc=5",
+      "titleMy": "📰 ထိုင်းအလုပ်သမားသတင်း — กรมการจัดหางาน ลุยตรวจไซต์ก่อสร้าง–บริษัทไลฟ์สดย่านห้วยขวาง–รัชดา ย้ำให้ปฏิบัติตามกฎหมายอย่างเคร่งครัด - Thaigov",
+      "summaryMy": "ထိုင်းအလုပ်သမားဝန်ကြီးဌာန / တရားဝင်သတင်းရင်းမြစ်မှ အလိုအလျောက်စုစည်းထားသော သတင်းအသစ်ဖြစ်ပါသည်။ အသေးစိတ်ကို မူရင်းလင့်ခ်တွင် ဖတ်ရှုပြီး eworkpermit.doe.go.th တွင် စစ်ဆေးပါ။",
+      "titleEn": "กรมการจัดหางาน ลุยตรวจไซต์ก่อสร้าง–บริษัทไลฟ์สดย่านห้วยขวาง–รัชดา ย้ำให้ปฏิบัติตามกฎหมายอย่างเคร่งครัด - Thaigov",
+      "summaryEn": "Automatically aggregated official Thailand migrant labour update. Verify details via the source link and eworkpermit.doe.go.th.",
+      "titleTh": "กรมการจัดหางาน ลุยตรวจไซต์ก่อสร้าง–บริษัทไลฟ์สดย่านห้วยขวาง–รัชดา ย้ำให้ปฏิบัติตามกฎหมายอย่างเคร่งครัด - Thaigov",
+      "summaryTh": "อัปเดตข่าวแรงงานต่างด้าวอัตโนมัติ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นทางและระบบ eworkpermit.doe.go.th"
+    },
+    {
+      "id": "auto-25523cffd155",
+      "date": "2026-12-30",
+      "category": "official_update",
+      "sourceName": "Thai MOL / DOE News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KeUY2Tm9iVklueldlMGg1ZFlyS1ViR3BtUktVb21UNFhXUlE0Q2tZM0M0amRtU1RPWkRmNmtSNkhZc3ZnRjNhVjBpdjFhbHRuM3NpWmMwdzlzM0E?oc=5",
+      "titleMy": "📰 ထိုင်းအလုပ်သမားသတင်း — กรมการจัดหางาน เร่งตรวจสอบเคส “จินเจียหยู” ย้ำอินฟลูเอนเซอร์ต่างชาติ ต้องได้รับใบอนุญาตก่อนเริ่มงาน - ช่อง3",
+      "summaryMy": "ထိုင်းအလုပ်သမားဝန်ကြီးဌာန / တရားဝင်သတင်းရင်းမြစ်မှ အလိုအလျောက်စုစည်းထားသော သတင်းအသစ်ဖြစ်ပါသည်။ အသေးစိတ်ကို မူရင်းလင့်ခ်တွင် ဖတ်ရှုပြီး eworkpermit.doe.go.th တွင် စစ်ဆေးပါ။",
+      "titleEn": "กรมการจัดหางาน เร่งตรวจสอบเคส “จินเจียหยู” ย้ำอินฟลูเอนเซอร์ต่างชาติ ต้องได้รับใบอนุญาตก่อนเริ่มงาน - ช่อง3",
+      "summaryEn": "Automatically aggregated official Thailand migrant labour update. Verify details via the source link and eworkpermit.doe.go.th.",
+      "titleTh": "กรมการจัดหางาน เร่งตรวจสอบเคส “จินเจียหยู” ย้ำอินฟลูเอนเซอร์ต่างชาติ ต้องได้รับใบอนุญาตก่อนเริ่มงาน - ช่อง3",
+      "summaryTh": "อัปเดตข่าวแรงงานต่างด้าวอัตโนมัติ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นทางและระบบ eworkpermit.doe.go.th"
+    },
+    {
+      "id": "auto-45041dd49362",
+      "date": "2026-12-30",
+      "category": "official_update",
+      "sourceName": "Thai MOL / DOE News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwdBVV95cUxPaXFNR1l4Q3FLTDNDNUtPWkxIZDRQbTBVeEtsdFM2aHpmM3RnaEJfX0dEeU1xb1VBa2ZCQVRnTnFEVHFEcXl1S2JHQTlEMk5KMmRWRldkOVAxWWQ0Z3RBeUM5bEp4TVE3bnVlTXpuWUpnNDY3LThmUWtFcTlrZHJIOFBaaUtMTDUwZnM5cUd4NlhJMGhDVnY0dWJscUNUcHZZeElFVm8zU3FKckZwX2wtMV9zQklOODROUlpxaERrc3BYdnNZZTlQb05uQ0tmN3Y3eFJyWTJwWnVvOXM5MC1QZEpyQ2pIV1VLWEM3d2d2ZGVvenNmek1YMnVxb2x5VDZCV2ltOUpZU0ZpSEs0WlN4TTBkOVZSZ1JaRzhWalFxeDhJU09TZ09OWk00SjVPaE9VSUpnWW1Od0NrdEZEdmFvU3VfMjJtazJYajdTUkpIUE9QTlB3dFVIbU1NWkI4Vk1vOGtFZ3J5dUhTUDFhSnoyN1MwX1pGQVNnLXdMeUdBNWJLZ2dMamptRW5HZFJyUlU0R0ZfRWtzVTE2RG1ZcGJRWWQ1U3RXSGVtXzVRVWQ2WmJ5VHdHWXRZajEySFhaOUxpdXBGRjg4akdCYnhTSWdmQndRZHp1YTE3NmM4MEl3dzdKN3NYazJXdUhwTjQ2VmI0X2JhWXQ1SEp3SEN3cjE3U21FdFdhV2dQd0xTVVRzUncyRjdrTkdPVTlnUFc2RVJCU3Y5Y3FPZWk2N0oyRmNiUDBjR1drNlptMWJRZUxrdEN4T1dETGpnZEVlMzBsLXl5YnVyeUlmLURWMkVQTXZjRW1uZkVCWFRucjE4UHB1eGxQel85b0JJX2lDQzRXZGJ0eWdKalV5dkQwelVzVkNweGlkTFFIbnJBbS1sbTd5Y3lRMzF0cFVxcXk2c2FwM3hQZVZIMnVHRlBkeWNxTUUwUzlsQnVHVFA4QUxwZ25IZ1JlSURLRWFzYVVDMzU5aUpaT0cxd2RhdUZLMExBcFBMWXY3ZENvVFBoSVlvb0pYNy1xTkJxdWF1REFKdjU5RjhJUmZaRndQajdGb2thYmt3RDV6WVBLTlhlQS1pLU55V1RfVEVlOGNkbEoyT3lfbWR1U3NYelk3RzlMRzMxcmJ4TDlXbl9RUjZtTXUyWFhKNnNpdkZCVXVrWjFCODZWSGQ1RGxrWDE5QlFhNmc2UjJ3SWJ6cm8wS3N0blVyZnNwalpGM3oyeVdKZ1gwLWUzMkY3N1J4amFEeDNIRE9RbVdsdXdnUTF5RjMwOU80bTBlLThDdkRrY0FEdW0wcUV1aVE?oc=5",
+      "titleMy": "📰 ထိုင်းအလုပ်သမားသတင်း — ภูเก็ตเร่งนำแรงงานต่างด้าวเข้าสู่ระบบประกันสังคม ยอดขึ้นทะเบียน 40,494 ราย เพิ่มขึ้นต่อเนื่อง พร้อมดันแรงงานอิสระ ม.40 เกินเป้าร้อยละ 101.12\n\nวันนี้ (30 ธันวาคม 2569) เวลา 09.30 น. ณ ห้องประชุมสำนักงานแรงงานจังหวัดภูเก็ต ชั้น 2 อำเภอเมืองภูเก็ต จังหวัดภูเก็ต นายรอมดอน หะยีอาแว รองผู้ว่าราชการจังหวัดภูเก็ต เป็นประธานการประชุมหัวหน้าส่วนราชการสังกัดกระทรวงแรงงานจังหวัดภูเก็ต ประจำเดือนธันวาคม 2569 ครั้งที่ 3/2570 เพื่อติดตามผลการดำเนินงานด้านแรงงาน รับทราบนโยบายสำคัญ และกำหนดแนวทางบริหารจัดการกำลังคนให้สอดคล้องกับสถานการณ์เศรษฐกิจและความต้องการแรงงานของจังหวัดภูเก็ต\n\nที่ประชุมได้ติดตามความคืบหน้าการนำแรงงานต่างด้าวเข้าสู่ระบบประกันสังคมตามพระราชบัญญัติประกันสังคม พ.ศ. 2533 ซึ่งเป็นมาตรการสำคัญในการสร้างหลักประกันด้านสวัสดิการและคุ้มครองสิทธิประโยชน์ให้แก่แรงงานอย่างถูกต้องตามกฎหมาย โดยข้อมูล ณ วันที่ 21 ธันวาคม 2569 พบว่า จังหวัดภูเก็ตมีแรงงานต่างด้าวได้รับใบอนุญาตทำงานจากกรมการจัดหางาน จำนวน 97,675 ราย ในจำนวนนี้เป็นแรงงานที่เข้าข่ายต้องขึ้นทะเบียนเป็นผู้ประกันตนตามมาตรา 33 จำนวน 73,758 - Facebook",
+      "summaryMy": "ထိုင်းအလုပ်သမားဝန်ကြီးဌာန / တရားဝင်သတင်းရင်းမြစ်မှ အလိုအလျောက်စုစည်းထားသော သတင်းအသစ်ဖြစ်ပါသည်။ အသေးစိတ်ကို မူရင်းလင့်ခ်တွင် ဖတ်ရှုပြီး eworkpermit.doe.go.th တွင် စစ်ဆေးပါ။",
+      "titleEn": "ภูเก็ตเร่งนำแรงงานต่างด้าวเข้าสู่ระบบประกันสังคม ยอดขึ้นทะเบียน 40,494 ราย เพิ่มขึ้นต่อเนื่อง พร้อมดันแรงงานอิสระ ม.40 เกินเป้าร้อยละ 101.12\n\nวันนี้ (30 ธันวาคม 2569) เวลา 09.30 น. ณ ห้องประชุมสำนักงานแรงงานจังหวัดภูเก็ต ชั้น 2 อำเภอเมืองภูเก็ต จังหวัดภูเก็ต นายรอมดอน หะยีอาแว รองผู้ว่าราชการจังหวัดภูเก็ต เป็นประธานการประชุมหัวหน้าส่วนราชการสังกัดกระทรวงแรงงานจังหวัดภูเก็ต ประจำเดือนธันวาคม 2569 ครั้งที่ 3/2570 เพื่อติดตามผลการดำเนินงานด้านแรงงาน รับทราบนโยบายสำคัญ และกำหนดแนวทางบริหารจัดการกำลังคนให้สอดคล้องกับสถานการณ์เศรษฐกิจและความต้องการแรงงานของจังหวัดภูเก็ต\n\nที่ประชุมได้ติดตามความคืบหน้าการนำแรงงานต่างด้าวเข้าสู่ระบบประกันสังคมตามพระราชบัญญัติประกันสังคม พ.ศ. 2533 ซึ่งเป็นมาตรการสำคัญในการสร้างหลักประกันด้านสวัสดิการและคุ้มครองสิทธิประโยชน์ให้แก่แรงงานอย่างถูกต้องตามกฎหมาย โดยข้อมูล ณ วันที่ 21 ธันวาคม 2569 พบว่า จังหวัดภูเก็ตมีแรงงานต่างด้าวได้รับใบอนุญาตทำงานจากกรมการจัดหางาน จำนวน 97,675 ราย ในจำนวนนี้เป็นแรงงานที่เข้าข่ายต้องขึ้นทะเบียนเป็นผู้ประกันตนตามมาตรา 33 จำนวน 73,758 - Facebook",
+      "summaryEn": "Automatically aggregated official Thailand migrant labour update. Verify details via the source link and eworkpermit.doe.go.th.",
+      "titleTh": "ภูเก็ตเร่งนำแรงงานต่างด้าวเข้าสู่ระบบประกันสังคม ยอดขึ้นทะเบียน 40,494 ราย เพิ่มขึ้นต่อเนื่อง พร้อมดันแรงงานอิสระ ม.40 เกินเป้าร้อยละ 101.12\n\nวันนี้ (30 ธันวาคม 2569) เวลา 09.30 น. ณ ห้องประชุมสำนักงานแรงงานจังหวัดภูเก็ต ชั้น 2 อำเภอเมืองภูเก็ต จังหวัดภูเก็ต นายรอมดอน หะยีอาแว รองผู้ว่าราชการจังหวัดภูเก็ต เป็นประธานการประชุมหัวหน้าส่วนราชการสังกัดกระทรวงแรงงานจังหวัดภูเก็ต ประจำเดือนธันวาคม 2569 ครั้งที่ 3/2570 เพื่อติดตามผลการดำเนินงานด้านแรงงาน รับทราบนโยบายสำคัญ และกำหนดแนวทางบริหารจัดการกำลังคนให้สอดคล้องกับสถานการณ์เศรษฐกิจและความต้องการแรงงานของจังหวัดภูเก็ต\n\nที่ประชุมได้ติดตามความคืบหน้าการนำแรงงานต่างด้าวเข้าสู่ระบบประกันสังคมตามพระราชบัญญัติประกันสังคม พ.ศ. 2533 ซึ่งเป็นมาตรการสำคัญในการสร้างหลักประกันด้านสวัสดิการและคุ้มครองสิทธิประโยชน์ให้แก่แรงงานอย่างถูกต้องตามกฎหมาย โดยข้อมูล ณ วันที่ 21 ธันวาคม 2569 พบว่า จังหวัดภูเก็ตมีแรงงานต่างด้าวได้รับใบอนุญาตทำงานจากกรมการจัดหางาน จำนวน 97,675 ราย ในจำนวนนี้เป็นแรงงานที่เข้าข่ายต้องขึ้นทะเบียนเป็นผู้ประกันตนตามมาตรา 33 จำนวน 73,758 - Facebook",
+      "summaryTh": "อัปเดตข่าวแรงงานต่างด้าวอัตโนมัติ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นทางและระบบ eworkpermit.doe.go.th"
+    },
+    {
       "id": "auto-9d0bbbeca860",
       "date": "2026-12-30",
       "category": "official_update",
