@@ -4,6 +4,19 @@
   "note": "Upload this file to https://github.com/thutakyawvibe/myworker-privacy (root: official_news.json) so MyWorker Thailand fetches live Myanmar-specific & Thailand labour updates automatically at $0 cost.",
   "items": [
     {
+      "id": "auto-c2a98bab1f67",
+      "date": "2026-12-31",
+      "category": "official_update",
+      "sourceName": "Thailand Labour English",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdlJxc1VCU1FMd2s0LWJCejJDbkNCa1VjTVQ4QzEzWW5sSkZpaXIyTUpQbW54WEE5a2wwSkhmRHJpb1NpbjM1NjlLeGFDMlVxQURrZW5mMWRiU1NKNFRtUVNVLXdrVkFEUTE3T09ueDFlTldNU3UyeFNvTjdmY3NWZDJXM3dodUN2UTFjWDZxWW96ekFWY0tF?oc=5",
+      "titleMy": "📰 ထိုင်းအလုပ်သမားသတင်း — Thailand extends work permits for 2.37 million migrant workers to 2029 - Thaiger",
+      "summaryMy": "ထိုင်းအလုပ်သမားဝန်ကြီးဌာန / တရားဝင်သတင်းရင်းမြစ်မှ အလိုအလျောက်စုစည်းထားသော သတင်းအသစ်ဖြစ်ပါသည်။ အသေးစိတ်ကို မူရင်းလင့်ခ်တွင် ဖတ်ရှုပြီး eworkpermit.doe.go.th တွင် စစ်ဆေးပါ။",
+      "titleEn": "Thailand extends work permits for 2.37 million migrant workers to 2029 - Thaiger",
+      "summaryEn": "Automatically aggregated official Thailand migrant labour update. Verify details via the source link and eworkpermit.doe.go.th.",
+      "titleTh": "Thailand extends work permits for 2.37 million migrant workers to 2029 - Thaiger",
+      "summaryTh": "อัปเดตข่าวแรงงานต่างด้าวอัตโนมัติ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นทางและระบบ eworkpermit.doe.go.th"
+    },
+    {
       "id": "auto-f9d68f1b469c",
       "date": "2026-12-31",
       "category": "official_update",
