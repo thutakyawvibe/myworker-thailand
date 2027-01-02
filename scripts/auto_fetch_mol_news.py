@@ -71,6 +71,28 @@ def main():
         data["items"] = items[:25]
         NEWS_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"ADDED {added} new official labour items.")
+        # Auto-broadcast newest item(s) to @MyWorkerThailand Telegram Channel with Forward-Ready Viral Footer
+        for new_item in items[:added]:
+            try:
+                msg = (
+                    f"🇹🇭🇲🇲 <b>MyWorker Thailand — တရားဝင် အလုပ်သမားသတင်းအသစ် ({today})</b>\n\n"
+                    f"📰 {new_item['titleEn']}\n\n"
+                    f"📌 {new_item['summaryMy']}\n\n"
+                    f"🌐 ဝဘ်ဆိုက်တွင် ဖတ်ရန်: https://myworkerthailand.com/#news\n"
+                    f"🤖 24/7 မေးမြန်းရန်: @MyWorkerThailandBot\n\n"
+                    f"📢 ထိုင်းရောက်မိတ်ဆွေများသိအောင် Forward မျှဝေပေးပါ 👉 @MyWorkerThailand"
+                )
+                payload = json.dumps({"key": "ttk2027", "text": msg}).encode("utf-8")
+                req = urllib.request.Request(
+                    "https://ttkdhamma.com/api/broadcast-myworker-news",
+                    data=payload,
+                    headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"},
+                    method="POST",
+                )
+                urllib.request.urlopen(req, timeout=15).read()
+                print("TG_BROADCAST_OK:", new_item["id"])
+            except Exception as e:
+                print("TG_BROADCAST_WARN:", e)
     else:
         print("No new items to add.")
 
