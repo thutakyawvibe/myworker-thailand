@@ -35,7 +35,7 @@ def main():
             req = urllib.request.Request(feed_url, headers={"User-Agent": "Mozilla/5.0"})
             xml_bytes = urllib.request.urlopen(req, timeout=20).read()
             root = ET.fromstring(xml_bytes)
-            for item in root.findall(".//item")[:5]:
+            for item in root.findall(".//item")[:15]:
                 title = (item.findtext("title") or "").strip()
                 link = (item.findtext("link") or "").strip()
                 if not title or not link or link in existing_urls:
