@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "note": "Upload this file to https://github.com/thutakyawvibe/myworker-privacy (root: official_news.json) so MyWorker Thailand fetches live Myanmar-specific & Thailand labour updates automatically at $0 cost.",
   "items": [
+    {
+      "id": "auto-3a5352f6b307",
+      "date": "2027-01-02",
+      "category": "official_update",
+      "sourceName": "Thai MOL / DOE News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44dU0yRHRzYnRYRmc1WnQtR3p4MUpNdWdhOG9mWHpaQ0F3TWdhSWxiYWlUOXZ3SW5XdjBOZGhVVkoxQjNoM3NiUnhWNkNoY2JzV29OYnlmRDFmMUM4YTI3cm5SSUxDXzVhTHIzeQ?oc=5",
+      "titleMy": "📰 ထိုင်းအလုပ်သမားသတင်း — กรมการจัดหางาน ตรวจติดตามสถานพยาบาลเอกชน เขตวังทองหลางและเขตภาษีเจริญ กำชับตรวจสุขภาพแรงงานต่างด้าวให้เป็นไปตามมาตรฐาน - NBT CONNEXT",
+      "summaryMy": "ထိုင်းအလုပ်သမားဝန်ကြီးဌာန / တရားဝင်သတင်းရင်းမြစ်မှ အလိုအလျောက်စုစည်းထားသော သတင်းအသစ်ဖြစ်ပါသည်။ အသေးစိတ်ကို မူရင်းလင့်ခ်တွင် ဖတ်ရှုပြီး eworkpermit.doe.go.th တွင် စစ်ဆေးပါ။",
+      "titleEn": "กรมการจัดหางาน ตรวจติดตามสถานพยาบาลเอกชน เขตวังทองหลางและเขตภาษีเจริญ กำชับตรวจสุขภาพแรงงานต่างด้าวให้เป็นไปตามมาตรฐาน - NBT CONNEXT",
+      "summaryEn": "Automatically aggregated official Thailand migrant labour update. Verify details via the source link and eworkpermit.doe.go.th.",
+      "titleTh": "กรมการจัดหางาน ตรวจติดตามสถานพยาบาลเอกชน เขตวังทองหลางและเขตภาษีเจริญ กำชับตรวจสุขภาพแรงงานต่างด้าวให้เป็นไปตามมาตรฐาน - NBT CONNEXT",
+      "summaryTh": "อัปเดตข่าวแรงงานต่างด้าวอัตโนมัติ กรุณาตรวจสอบรายละเอียดจากลิงก์ต้นทางและระบบ eworkpermit.doe.go.th"
+    },
     {
       "id": "auto-c2a98bab1f67",
       "date": "2026-12-31",
